@@ -1,6 +1,6 @@
 name: Rustdesk-Server
 url: https://github.com/casse-boubou/addon-rustdesk-server
-version: aec88ce
+version: fc6d582
 slug: rustdesk-server
 arch:
 - aarch64
